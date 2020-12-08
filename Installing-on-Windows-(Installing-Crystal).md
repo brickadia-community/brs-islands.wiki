@@ -14,6 +14,6 @@ Once you've downloaded Debian, open it up and run these commands in order. Note 
 
 `sudo apt-get update`
 
-`sudo apt-get install crystal libxml-dev libyaml-dev`
+`sudo apt-get install crystal libxml2-dev libyaml-dev`
 
 At this point, if no errors have occurred, you should have Crystal installed! Now, you can follow the installation guides on my tools to get them working.
